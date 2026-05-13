@@ -1,10 +1,16 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+
 
 /* Import custom UI utilities */
 @import './components/ui-utils.css';
 @import './AudioPlayer/custom-audioplayer.css';
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
 
 :root {
   --melody-purple-900: rgba(45,30,55,0.98);
